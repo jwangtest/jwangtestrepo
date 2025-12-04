@@ -8,6 +8,7 @@ public class UserRepository {
     
     // UnusedPrivateField - PMD error
     private String debugToken = "never used";
+
     
     // AvoidCatchingGenericException - PMD error
     public void loadUser() {
